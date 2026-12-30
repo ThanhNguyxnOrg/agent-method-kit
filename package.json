@@ -1,0 +1,41 @@
+{
+  "name": "@thanhnguyxn/agent-method-kit",
+  "version": "0.1.0",
+  "description": "Research-backed methods, portable Agent Skills, and executable quality tools for AI agents.",
+  "license": "MIT",
+  "author": "ThanhNguyxnOrg",
+  "homepage": "https://github.com/ThanhNguyxnOrg/agent-method-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThanhNguyxnOrg/agent-method-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThanhNguyxnOrg/agent-method-kit/issues"
+  },
+  "bin": {
+    "agent-method-kit": "bin/install.js"
+  },
+  "files": [
+    "skills",
+    "assets",
+    "bin",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "verify": "python tools/validate_suite.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex"
+  ]
+}
