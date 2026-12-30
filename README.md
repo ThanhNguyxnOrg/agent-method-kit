@@ -1,3 +1,5 @@
+![Agent Method Kit theme](assets/theme.jpg)
+
 # Agent Method Kit
 
 **Research-backed methods, portable Agent Skills, and executable quality tools.**
