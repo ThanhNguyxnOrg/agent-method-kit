@@ -36,6 +36,7 @@
     "agent-skills",
     "ai-agents",
     "claude-code",
-    "codex"
+    "codex",
+    "quality-tools"
   ]
 }
