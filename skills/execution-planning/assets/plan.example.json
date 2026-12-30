@@ -1,0 +1,26 @@
+{
+  "goal": "Release a validated portable skill package",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Write skill specification",
+      "deliverable": "Reviewed SKILL.md and acceptance criteria",
+      "depends_on": [],
+      "verification": "Run the skills format validator"
+    },
+    {
+      "id": "T2",
+      "title": "Implement deterministic helper",
+      "deliverable": "Runnable helper and unit tests",
+      "depends_on": ["T1"],
+      "verification": "Run unit tests and inspect exit status"
+    },
+    {
+      "id": "T3",
+      "title": "Run behavior evaluation",
+      "deliverable": "Baseline and treatment results",
+      "depends_on": ["T1", "T2"],
+      "verification": "Compare identical task IDs and document regressions"
+    }
+  ]
+}

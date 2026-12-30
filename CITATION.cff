@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Agent Method Kit in research, teaching, or a product, please cite this repository."
+title: "Agent Method Kit"
+type: software
+authors:
+  - name: "ThanhNguyxnOrg contributors"
+repository-code: "https://github.com/ThanhNguyxnOrg/agent-method-kit"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-30
+abstract: "A portable, research-informed suite of Agent Skills, deterministic helpers, and evaluation tools for reasoning, planning, decision-making, verification, and communication."
+keywords:
+  - agent-skills
+  - llm-agents
+  - reasoning
+  - planning
+  - evaluation

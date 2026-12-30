@@ -1,0 +1,20 @@
+{
+  "outcome": "Choose and deliver a safe migration plan",
+  "scope": "The current service and its production data paths",
+  "coverage_statement": "Categories cover discovery, compatibility, migration, rollout, and recovery within the stated service boundary.",
+  "out_of_scope": "Unrelated infrastructure modernization",
+  "categories": [
+    {
+      "id": "discovery",
+      "label": "Current-state discovery",
+      "scope": "Inventory current dependencies and data flows",
+      "overlap_check": "checked: none identified"
+    },
+    {
+      "id": "rollout",
+      "label": "Rollout and recovery",
+      "scope": "Release, monitor, and rollback",
+      "overlap_check": "checked: none identified"
+    }
+  ]
+}

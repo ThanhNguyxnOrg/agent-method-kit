@@ -1,0 +1,23 @@
+{
+  "claims": [
+    {
+      "id": "C-01",
+      "text": "The repository's validator supports Python 3.10 and later.",
+      "status": "supported",
+      "sources": [
+        {
+          "title": "Agent Method Kit pyproject.toml",
+          "url": "https://github.com/ThanhNguyxnOrg/agent-method-kit/blob/main/pyproject.toml",
+          "accessed_at": "2026-12-30",
+          "excerpt": "requires-python = \">=3.10\""
+        }
+      ]
+    },
+    {
+      "id": "C-02",
+      "text": "This skill guarantees that every generated claim is true.",
+      "status": "unverified",
+      "sources": []
+    }
+  ]
+}
