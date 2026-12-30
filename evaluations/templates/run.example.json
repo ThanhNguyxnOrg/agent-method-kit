@@ -1,0 +1,21 @@
+{
+  "run_id": "example-not-a-measurement",
+  "arm": "baseline",
+  "model": "REPLACE_WITH_EXACT_MODEL_VERSION",
+  "runtime": "REPLACE_WITH_RUNTIME_AND_VERSION",
+  "date": "YYYY-MM-DD",
+  "skill_commit": "baseline-no-skill",
+  "settings": {
+    "temperature": null,
+    "reasoning_effort": null,
+    "tools": []
+  },
+  "tasks": [
+    {
+      "task_id": "frame-001",
+      "success": false,
+      "verifier": "REPLACE_WITH_ACTUAL_VERIFIER_RESULT",
+      "notes": "Example template only; replace with measured data."
+    }
+  ]
+}

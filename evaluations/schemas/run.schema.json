@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMK evaluation run",
+  "type": "object",
+  "required": ["run_id", "arm", "model", "runtime", "date", "skill_commit", "tasks"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "arm": {"enum": ["baseline", "single-skill", "routed-suite", "ablation"]},
+    "model": {"type": "string"},
+    "runtime": {"type": "string"},
+    "date": {"type": "string"},
+    "skill_commit": {"type": "string"},
+    "settings": {"type": "object"},
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["task_id", "success"],
+        "properties": {
+          "task_id": {"type": "string"},
+          "success": {"type": "boolean"},
+          "verifier": {"type": "string"},
+          "notes": {"type": "string"},
+          "latency_ms": {"type": "number", "minimum": 0},
+          "input_tokens": {"type": "integer", "minimum": 0},
+          "output_tokens": {"type": "integer", "minimum": 0},
+          "cost": {"type": "number", "minimum": 0}
+        }
+      }
+    }
+  }
+}
