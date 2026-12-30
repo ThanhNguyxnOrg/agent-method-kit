@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMK weighted rubric",
+  "type": "object",
+  "required": ["criteria"],
+  "properties": {
+    "threshold": {"type": "number", "minimum": 0, "maximum": 100},
+    "criteria": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "weight", "score", "evidence"],
+        "properties": {
+          "id": {"type": "string"},
+          "weight": {"type": "number", "exclusiveMinimum": 0},
+          "score": {"type": "number", "minimum": 0, "maximum": 4},
+          "evidence": {"type": "string"},
+          "required": {"type": "boolean"},
+          "minimum_score": {"type": "number", "minimum": 0, "maximum": 4}
+        }
+      }
+    }
+  }
+}

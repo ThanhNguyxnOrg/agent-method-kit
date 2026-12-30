@@ -1,0 +1,8 @@
+{
+  "threshold": 75,
+  "criteria": [
+    {"id": "correctness", "weight": 5, "score": 4, "evidence": "All unit and integration tests passed.", "required": true, "minimum_score": 3},
+    {"id": "completeness", "weight": 3, "score": 3, "evidence": "All requested files are present.", "required": true, "minimum_score": 3},
+    {"id": "maintainability", "weight": 2, "score": 3, "evidence": "Modules are small and documented.", "required": false, "minimum_score": 0}
+  ]
+}

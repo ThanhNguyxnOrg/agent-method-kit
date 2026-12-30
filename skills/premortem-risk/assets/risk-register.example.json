@@ -1,0 +1,13 @@
+{
+  "risks": [
+    {
+      "id": "R-01",
+      "statement": "Because the upstream API may change without notice, integration requests may fail after release, causing an outage.",
+      "probability": 3,
+      "impact": 5,
+      "early_warning": "Upstream deprecation notice or rising contract-test failures",
+      "mitigation": "Add contract tests and isolate the adapter",
+      "contingency": "Disable the integration behind a feature flag"
+    }
+  ]
+}
