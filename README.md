@@ -40,6 +40,18 @@ Each skill is independently installable: copy its directory into a compatible ru
 
 ## Quick start
 
+Install all nine skills into a project with npm:
+
+```bash
+# Claude Code (.claude/skills/)
+npx @thanhnguyxn/agent-method-kit
+
+# Codex (.agents/skills/)
+npx @thanhnguyxn/agent-method-kit codex
+```
+
+Or work from a clone:
+
 1. Browse [the skill catalog](skills/README.md).
 2. Install one or more skill folders into a skills-compatible agent runtime. Installation paths differ by runtime; consult that runtime's documentation.
 3. Tell the agent the task normally. Skills should be discovered through their descriptions and activated only when relevant.
